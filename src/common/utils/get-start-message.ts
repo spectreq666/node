@@ -66,7 +66,7 @@ export async function getStartMessage(appPort: number, app: INestApplication) {
     const systemInfo = getSystemInfo();
 
     return renderBox(`Remnawave Node v${__RWNODE_VERSION__}`, [
-        'Docs → https://docs.rw\nCommunity → https://t.me/remnawave',
+        'Docs → https://docs.rw\nCommunity → https://docs.rw/tg/remnawave',
         `API Port: ${appPort}`,
         `XRay Core: v${xrayInfo.version || 'N/A'}\nXRay Path: ${xrayInfo.path}`,
         `${systemInfo.cpus}C, ${systemInfo.cpuModel}, ${prettyBytes(systemInfo.memoryTotal)}`,
